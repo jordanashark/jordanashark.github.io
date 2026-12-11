@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jordana Wilkes — Projects, Skills &amp; Books</title>
+<meta name="claude:search" content="A dark 90s-hacker style personal portfolio listing 13 science, code, and humanities projects plus skills. A spinning 3D halftone-dot iris flower, a horizontally scrolling shelf of books, and a scrolling ticker of physics equations. Filter projects by field. Similar to creative-developer portfolio sites.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital@0;1&display=swap">
 <style>
 :root{--bg:#05030d;--ink:#ddd8ff;--dim:#8c86bd;--p:#9d6bff;--b:#4f7cff;--line:#2b2358;--card:rgba(12,8,32,.72);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -38,7 +39,7 @@ h2{font:400 clamp(40px,7vw,72px)/1 "VT323",monospace;color:var(--p);margin-botto
 .f button{font:inherit;color:var(--dim);background:rgba(5,3,13,.7);border:1px solid var(--line);padding:5px 14px;cursor:pointer;transition:.2s}
 .f button:hover{color:#fff;border-color:var(--b)}
 .f button[aria-pressed=true]{color:#05030d;background:linear-gradient(90deg,var(--p),var(--b));border-color:transparent}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;transition:.25s}
+.g{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;transition:.25s}
 .g.sw .c{opacity:0;transform:scale(.9)}
 .c{position:relative;background:var(--card);backdrop-filter:blur(3px);border:1px solid var(--line);padding:18px;cursor:pointer;overflow:hidden;transition:.3s;opacity:0;transform:translateY(18px);text-align:left}
 .c.in{opacity:1;transform:none}
@@ -49,7 +50,7 @@ h2{font:400 clamp(40px,7vw,72px)/1 "VT323",monospace;color:var(--p);margin-botto
 .c h3{font:400 24px/1.15 "VT323",monospace;color:#fff;letter-spacing:.01em}
 .c .t{color:var(--dim);font-size:12.5px;margin-top:10px}
 .c .m{max-height:0;overflow:hidden;transition:max-height .4s,margin .4s;color:var(--dim);font-size:13px}
-.c.open .m{max-height:140px;margin-top:14px}
+.c.open .m{max-height:340px;margin-top:14px}
 .c .m a{display:inline-block;margin-top:6px}
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
 .sk h3{font:400 28px/1 "VT323",monospace;color:var(--b);margin-bottom:12px}
@@ -68,27 +69,15 @@ h2{font:400 clamp(40px,7vw,72px)/1 "VT323",monospace;color:var(--p);margin-botto
 .ct a::before{content:"> ";color:var(--p)}
 footer{padding:50px 22px calc(40px + env(safe-area-inset-bottom,0px));color:var(--dim);font-size:12px;overflow:hidden}
 #wave{color:var(--b);font-size:14px;line-height:1;white-space:nowrap;overflow:hidden;margin-bottom:12px}
-.sh{position:fixed;left:0;bottom:7vh;z-index:1;pointer-events:none;color:var(--b);opacity:.3;font-size:12px;line-height:1.05;white-space:pre;animation:sw 46s linear infinite}
-.sh pre{font:inherit;animation:bob 5s ease-in-out infinite}
-@keyframes sw{from{transform:translateX(-420px)}to{transform:translateX(105vw)}}
-@keyframes bob{50%{transform:translateY(-22px) rotate(-2deg)}}
 #boot{position:fixed;inset:0;z-index:99;background:var(--bg);color:var(--p);padding:12vh 22px;font-size:14px;transition:opacity .6s,visibility .6s}
 #boot.hide{opacity:0;visibility:hidden}
 #boot p{margin-bottom:4px}
-@media(max-width:700px){.sh{display:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.c{opacity:1;transform:none}}
+@media(max-width:700px){@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.c{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div id="boot" aria-hidden="true"></div>
 <canvas id="bg" aria-hidden="true"></canvas>
-<div class="sh" aria-hidden="true"><pre>
-              ,-.
-        _..--'   '--.._
- &gt;&lt;_.--'                 '|====
- &gt;&lt;‾'--.._           ..--'|
-          '--.    ,-'
-              '-'</pre></div>
 
 <div class="tick" aria-hidden="true"><div>
 iħ ∂ψ/∂t = Ĥψ &nbsp;·&nbsp; ∇×B = μ₀J + μ₀ε₀ ∂E/∂t &nbsp;·&nbsp; S = k ln W &nbsp;·&nbsp; ⟨ψ|H|ψ⟩ ≥ E₀ &nbsp;·&nbsp; F = −∇U &nbsp;·&nbsp; θₙ = n·137.5° &nbsp;·&nbsp; sᵗ⁺¹ = f(sᵗ, N(sᵗ)) &nbsp;·&nbsp; R₀ = β/γ &nbsp;·&nbsp;
@@ -99,7 +88,7 @@ iħ ∂ψ/∂t = Ĥψ &nbsp;·&nbsp; ∇×B = μ₀J + μ₀ε₀ ∂E/∂t &nbs
 <div class="w hero">
   <h1 data-t="Jordana Wilkes">Jordana Wilkes</h1>
   <p class="type" id="ty" aria-live="off"></p>
-  <p class="meta">I want to help develop ways of understanding the natural world that account for its complexity, agency, and interconnectedness, and ultimately reshape our relationship with.</p>
+  <p class="meta">I model living things, quantum systems and ancient languages. 13 projects, one folder.</p>
   <nav><a href="#projects">projects</a><a href="#skills">skills</a><a href="#books">books</a><a href="#contact">contact</a></nav>
 </div>
 
@@ -112,18 +101,20 @@ iħ ∂ψ/∂t = Ĥψ &nbsp;·&nbsp; ∇×B = μ₀J + μ₀ε₀ ∂E/∂t &nbs
 
 <section id="skills"><div class="w">
   <h2 data-t="/skills">/skills</h2>
-  <p class="sub">What these projects ran on.</p>
+  <p class="sub">Languages and technical skills.</p>
   <div class="sk">
-    <div><h3>code</h3><span>Python</span><span>polyglot programming</span><span>algorithms</span><span>PRNG design</span></div>
-    <div><h3>computation</h3><span>cellular automata</span><span>variational quantum algorithms</span><span>population modelling</span><span>epidemiology models</span><span>linear algebra</span></div>
-    <div><h3>science</h3><span>organic synthesis</span><span>biomimetic design</span><span>electroreception simulation</span><span>circuit design</span><span>quantum randomness</span></div>
-    <div><h3>humanities</h3><span>Linear B and Ancient Greek</span><span>Renaissance art analysis</span><span>Neo-Platonism</span><span>geopolitics of water</span></div>
+    <div><h3>languages</h3><span>Python</span><span>C/C++</span><span>Bash/Shell Scripting</span><span>R</span><span>MATLAB</span><span>Mathematica</span><span>HTML</span><span>CSS</span><span>Markdown</span></div>
+    <div><h3>data and tools</h3><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Git/GitHub</span><span>Bioinformatics</span></div>
+    <div><h3>math and modelling</h3><span>Linear algebra</span><span>Multivariable calculus</span><span>Stochastic modelling</span><span>Monte Carlo simulations</span></div>
+    <div><h3>quantum</h3><span>Quantum algorithms</span><span>Qiskit</span><span>Cirq</span><span>Optics</span></div>
+    <div><h3>security</h3><span>Cryptanalysis</span><span>Ethical hacking</span><span>Social engineering</span></div>
+    <div><h3>hardware</h3><span>Hardware prototyping</span></div>
   </div>
 </div></section>
 
 <section id="books"><div class="w">
   <h2 data-t="/books">/books</h2>
-  <p class="sub">These are a couple of the books I have read. I'll update it soon!</p>
+  <p class="sub">124 books I have read. Scroll, drag or use the arrows, and hover a spine to read its title.</p>
   <div class="sf" id="sf"></div>
   <div class="bn"><button id="bl" aria-label="Scroll books left">&lt;</button><div class="pr"><i id="pg"></i></div><button id="br" aria-label="Scroll books right">&gt;</button></div>
   <p class="cap" id="cap">&nbsp;</p>
@@ -139,24 +130,25 @@ iħ ∂ψ/∂t = Ĥψ &nbsp;·&nbsp; ∇×B = μ₀J + μ₀ε₀ ∂E/∂t &nbs
 
 <script>
 const P=[
-["Modelling Slime Mold Intelligence Through Cellular Automata","models life","cellular automata, slime mold"],
-["Variational Quantum Eigensolver in Python","physics code","quantum computing, Python"],
-["Cyanex: A Bio-Inspired Solution for Water Filtration of Microplastics and Pharmaceutical Waste","life","biomimicry, water"],
-["Linear B Ancient Greek Translation Tool","code arts","linguistics, tooling"],
-["Piety, Lust, and Femininity: An Analysis of Lilith in Renaissance Art","arts","art history"],
-["Global Effects of the Yarlung Tsangpo CCP Mega-Dam in Tibet","world","hydrology, geopolitics"],
-["Marine Animal Population Density Model","models life","ecology, modelling"],
-["Ampullae of Lorenzini Simulation","physics life","shark electroreception"],
-["PRNG Research and Creation","code","randomness"],
-["Quantum Random Number Generator (QRNG)","physics code","quantum, entropy"],
-["Dante’s Lucifer as a Reflection of Neo-Platonic Ideas of Evil","arts","literature, philosophy"],
-["Measles Epidemiology Model","models life","epidemiology"],
-["Genetic Inheritance Linear Algebra Model","models life","linear algebra, genetics"]];
-const F=["all","physics","life","models","code","arts","world"];
+["Modelling Slime Mold Intelligence Through Cellular Automata","models life","Wolfram Language, cellular automata","A cellular automaton written in the Wolfram language to recreate the adaptive behavior of slime mold; specifically, a mathematical model of its decentralized decision-making to locate nutrients and optimize its movement paths.","https://community.wolfram.com/t/wsrp25-modeling-slime-mold-intelligence-through-cellular-automata/25711"],
+["Variational Quantum Eigensolver in Python","physics code","Python, quantum algorithms","Wrote Python code to create a program that uses combined quantum and classical algorithms to solve systems for their eigenvalues and eigenvectors.",""],
+["Cyanex: A Bio-Inspired Solution for Water Filtration of Microplastics and Pharmaceutical Waste","life","biomimicry, water filtration","I developed Cyanex, a complex yet cost-effective solution for filtering microplastics, pesticides, and pharmaceutical waste out of drinking water, inspired by the properties of jellyfish mucus.",""],
+["Linear B Ancient Greek Translation Tool","code arts","Python, Mycenaean Greek","The first translation tool that translates directly from English to Mycenaean Greek (via ancient Greek) and displays output as written in their original script, Linear B, through code written in Python.",""],
+["Piety, Lust, and Femininity: An Analysis of Lilith in Renaissance Art","arts","art history, iconography","An analysis of feminine symbolism in Renaissance painting: though rarely depicted outright, Lilith’s myth haunted early modern representations of Mary and female sin, operating as a conceptual and iconographic foil that deepened Eve’s internal dichotomy.",""],
+["Ampullae of Lorenzini Simulation","physics life code","Wolfram Language, electroreception","A computer simulation of the electroreceptors around sharks’ mouths and snouts and the underlying physics about how they work, written in the Wolfram language.",""],
+["Development and Analysis of a Reconnaissance-Technique Knowledge Graph","security code","ICCWS 2023, published","A paper outlining a potential tool for training models and pen-testers on ontological graphs and field data. Submitted to the 2023 International Cyber Warfare and Security conference and published in the conference proceedings.","https://papers.academic-conferences.org/index.php/iccws/article/view/1041"],
+["Chandrasekhar Limit","physics models","Desmos, astrophysics","An interactive Desmos model that plots a white dwarf’s total energy (electron degeneracy plus gravitational forces) as a function of radius, using a slider to demonstrate how the stable equilibrium point vanishes when mass exceeds the Chandrasekhar limit.",""],
+["Dante’s Lucifer as a Reflection of Neo-Platonic Ideas of Evil","arts","essay, Neo-Platonism","An essay arguing that Dante’s Inferno reflects the Neo-Platonic and Augustinian conception of evil not as an active force but as a privation: an absence of good, will, and intellect.",""],
+["PRNG Research and Creation","code security","cryptanalysis, 5 algorithms","During a study of pseudo-random number generators, I built, tested, and then cracked 5 different algorithms, analyzing the strengths and weaknesses of each.",""],
+["Quantum Random Number Generator (QRNG)","physics","quantum optics, hardware","Using the principles of quantum optics, I engineered and built a completely custom device to generate truly random numbers.",""],
+["Measles Epidemiology Model","models life","interactive model, epidemiology","An interactive program modelling the spread of measles in vaccinated and unvaccinated populations.",""],
+["Genetic Inheritance Linear Algebra Model","models life","population genetics, Hardy-Weinberg","This model simulates how allele and genotype frequencies change across generations through random mating. It demonstrates fundamental population genetics principles, particularly the Hardy-Weinberg equilibrium.",""]];
+const F=["all","physics","life","models","code","security","arts"];
 const g=document.getElementById('g'),f=document.getElementById('f');
 P.forEach((p,i)=>{const d=document.createElement('article');d.className='c';d.tabIndex=0;d.dataset.c=p[1];d.setAttribute('role','button');d.setAttribute('aria-expanded','false');
-d.innerHTML=`<h3></h3><div class="t">${p[2]}</div><div class="m">// add a short description here.<br><a href="#" onclick="event.stopPropagation()">open project</a></div>`;
-d.querySelector('h3').textContent=p[0];
+d.innerHTML='<h3></h3><div class="t"></div><div class="m"><span></span></div>';
+d.querySelector('h3').textContent=p[0];d.querySelector('.t').textContent=p[2];d.querySelector('.m span').textContent=p[3];
+if(p[4]){const l=document.createElement('a');l.href=p[4];l.target='_blank';l.rel='noopener';l.textContent='open project';l.onclick=e=>e.stopPropagation();const m=d.querySelector('.m');m.appendChild(document.createElement('br'));m.appendChild(l)}
 const tg=()=>{const o=d.classList.toggle('open');d.setAttribute('aria-expanded',o)};
 d.onclick=tg;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}};g.appendChild(d)});
 const cards=[...g.children];
@@ -307,7 +299,7 @@ addEventListener('pointermove',e=>{if(dg)sf.scrollLeft=sl0-(e.clientX-dx0)});
 addEventListener('pointerup',()=>{dg=false;sf.classList.remove('dr')});
 
 // boot sequence + typewriter
-const L=['> mounting /projects ... ok','> mounting /skills ... ok','> loading iris.3d ... ok','> releasing shark ... ok','> 17 projects found'];
+const L=['> mounting /projects ... ok','> mounting /skills ... ok','> loading iris.3d ... ok','> 13 projects found'];
 const bt=document.getElementById('boot');let bi=0;
 const bv=setInterval(()=>{if(bi<L.length){const p=document.createElement('p');p.textContent=L[bi++];bt.appendChild(p)}else{clearInterval(bv);bt.classList.add('hide');type()}},230);
 const W2=['simulating slime molds','solving for the ground state','building a water filter from nature’s blueprint','translating Linear B','reading Dante through Plotinus'];
