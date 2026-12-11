@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jordana Wilkes — Projects, Skills &amp; Books</title>
+<title>Jordana Wilkes</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital@0;1&display=swap">
 <style>
 :root{--bg:#05030d;--ink:#ddd8ff;--dim:#8c86bd;--p:#9d6bff;--b:#4f7cff;--line:#2b2358;--card:rgba(12,8,32,.72);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -160,7 +160,15 @@ cards.forEach(c=>io.observe(c));document.querySelectorAll('h2').forEach(h=>io.ob
 function scr(el){const s=el.dataset.t,ch='01#%&▒░▓';let i=0;const v=setInterval(()=>{el.textContent=s.split('').map((c,k)=>k<i?c:ch[Math.random()*ch.length|0]).join('');if(++i>s.length)clearInterval(v)},45)}
 
 // books (title|author)
-const BK=`The Lily in the Valley|Honoré de Balzac
+const BK=`
+On the Origin of Species: Charles Darwin
+The Blue Machine|Helen Czerksi
+Galapagos: A Natural History|Michale H. Jackson
+Wildlife of the Galapagos|Julian Fitter, Daniel Fitter, and David Hosking
+Robert's Ruley of Order| Henry M. Robert III
+The Light Eaters|Zoe Schlanger
+Braiding Sweetgrass|Robin Wall Kimmerer
+The Lily in the Valley|Honoré de Balzac
 Liberté|Paul Éluard
 Le Petit Prince|Antoine de Saint-Exupéry
 Leaves of Grass (First Edition)|Walt Whitman
@@ -180,9 +188,6 @@ Annihilation|Jeff VanderMeer
 The Hunger Games|Suzanne Collins
 Catching Fire|Suzanne Collins
 Mockingjay|Suzanne Collins
-Shatter Me|Tahereh Mafi
-Unravel Me|Tahereh Mafi
-Ignite Me|Tahereh Mafi
 The Song of Achilles|Madeline Miller
 Circe|Madeline Miller
 Ariadne|Jennifer Saint
@@ -191,13 +196,10 @@ The Sea of Monsters|Rick Riordan
 The Titan’s Curse|Rick Riordan
 The Battle of the Labyrinth|Rick Riordan
 The Last Olympian|Rick Riordan
-Last Night at the Telegraph Club|Malinda Lo
-Patron Saints of Nothing|Randy Ribay
 The Art of Mac Malware|Patrick Wardle
 The Ghidra Book|Chris Eagle and Kara Nance
 Practical Social Engineering|Joe Gray
 Hunting Cyber Criminals|Vinny Troia
-CompTIA Pentest+ Study Guide|Mike Chapple and David Seidl
 Black Hat Python (2nd Edition)|Justin Seitz and Tim Arnold
 Automate the Boring Stuff with Python (2nd Edition)|Al Sweigart
 Purple Team Field Manual|Tim Bryant
@@ -250,17 +252,12 @@ Quantum Mechanics: The Theoretical Minimum|Leonard Susskind and Art Friedman
 Special Relativity and Classical Field Theory: The Theoretical Minimum|Leonard Susskind and Art Friedman
 Greatest Hits|Harlan Ellison
 General Chemistry|Linus Pauling
-Science and Cooking|Michael Brenner, Pia Sørensen and David Weitz
 The Periodic Table|Tom Jackson
 Novels and Stories 1950–1962|Kurt Vonnegut
 Siddhartha|Hermann Hesse
-Leave Me Behind|Kim Morovona
-A Ballad of Phantoms and Hope|K M Moronova
-The Hollow Boys|Monty Jay
+Love Hypothesis|Ali Hazelwood
+Love, Theoretically|Ali Hazelwood
 The Guide to the Perplexed|Moses Maimonides
-The Naturals|Jennifer Lynn Barnes
-Fourth Wing|Rebecca Yarros
-A Study in Drowning|Ava Reid
 Brave New World|Aldous Huxley
 Hitler’s Willing Executioners|Daniel Jonah Goldhagen
 A History of the Middle East|Peter Mansfield
@@ -273,7 +270,6 @@ Perception: The Basics|Bence Nanay
 Art of War|Sun Tzu
 Slaughterhouse-Five|Kurt Vonnegut
 Animal Farm|George Orwell
-Lore|Alexandra Bracken
 Miss Peregrine’s Home for Peculiar Children|Ransom Riggs
 Hollow City|Ransom Riggs
 Library of Souls|Ransom Riggs
