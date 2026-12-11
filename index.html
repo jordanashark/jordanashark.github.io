@@ -160,8 +160,7 @@ cards.forEach(c=>io.observe(c));document.querySelectorAll('h2').forEach(h=>io.ob
 function scr(el){const s=el.dataset.t,ch='01#%&▒░▓';let i=0;const v=setInterval(()=>{el.textContent=s.split('').map((c,k)=>k<i?c:ch[Math.random()*ch.length|0]).join('');if(++i>s.length)clearInterval(v)},45)}
 
 // books (title|author)
-const BK=`
-On the Origin of Species: Charles Darwin
+const BK=`On the Origin of Species: Charles Darwin
 The Blue Machine|Helen Czerksi
 Galapagos: A Natural History|Michale H. Jackson
 Wildlife of the Galapagos|Julian Fitter, Daniel Fitter, and David Hosking
