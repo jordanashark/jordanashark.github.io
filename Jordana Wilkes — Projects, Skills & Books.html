@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jordana Wilkes — Projects, Skills &amp; Books</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital@0;1&display=swap">
+<style>
+:root{--bg:#05030d;--ink:#ddd8ff;--dim:#8c86bd;--p:#9d6bff;--b:#4f7cff;--line:#2b2358;--card:rgba(12,8,32,.72);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:15px/1.65 "Space Mono",ui-monospace,Menlo,Consolas,monospace;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px)}
+#bg{position:fixed;inset:0;z-index:0;width:100%;height:100%}
+main,.tick,footer{position:relative;z-index:2}
+a{color:var(--b);text-decoration:none}a:hover,a:focus-visible{color:#fff;outline:1px dashed var(--p);outline-offset:3px}
+.tick{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);color:var(--dim);font-size:13px;padding:6px 0;background:rgba(5,3,13,.8)}
+.tick div{display:inline-block;animation:tk 60s linear infinite}
+@keyframes tk{to{transform:translateX(-50%)}}
+.w{max-width:1100px;margin:0 auto;padding:0 22px}
+.hero{min-height:calc(100svh - 34px);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font:400 clamp(72px,15vw,190px)/.85 "VT323",monospace;letter-spacing:-.01em;background:linear-gradient(100deg,#fff 0%,var(--p) 45%,var(--b) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;position:relative;width:max-content;max-width:100%}
+.hero h1::before,.hero h1::after{content:attr(data-t);position:absolute;inset:0;background:inherit;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0}
+.hero h1:hover::before{opacity:.9;transform:translate(-4px,2px);clip-path:inset(10% 0 55% 0);animation:gl .4s steps(2) infinite}
+.hero h1:hover::after{opacity:.9;transform:translate(4px,-2px);clip-path:inset(55% 0 10% 0);animation:gl .3s steps(2) infinite reverse}
+@keyframes gl{50%{transform:translate(3px,3px)}}
+.type{font-size:clamp(16px,2.4vw,22px);margin-top:26px;min-height:2em;color:var(--ink)}
+.type::after{content:"█";color:var(--p);animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.meta{margin-top:14px;color:var(--dim);max-width:46ch}
+nav{display:flex;gap:22px;margin-top:34px;flex-wrap:wrap}
+nav a{border:1px solid var(--line);padding:6px 14px;background:rgba(5,3,13,.7);transition:.2s}
+nav a:hover{border-color:var(--p);box-shadow:0 0 18px rgba(157,107,255,.45);transform:translateY(-2px)}
+section{padding:90px 0 40px}
+h2{font:400 clamp(40px,7vw,72px)/1 "VT323",monospace;color:var(--p);margin-bottom:8px}
+.sub{color:var(--dim);margin-bottom:28px;max-width:60ch}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.f button{font:inherit;color:var(--dim);background:rgba(5,3,13,.7);border:1px solid var(--line);padding:5px 14px;cursor:pointer;transition:.2s}
+.f button:hover{color:#fff;border-color:var(--b)}
+.f button[aria-pressed=true]{color:#05030d;background:linear-gradient(90deg,var(--p),var(--b));border-color:transparent}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;transition:.25s}
+.g.sw .c{opacity:0;transform:scale(.9)}
+.c{position:relative;background:var(--card);backdrop-filter:blur(3px);border:1px solid var(--line);padding:18px;cursor:pointer;overflow:hidden;transition:.3s;opacity:0;transform:translateY(18px);text-align:left}
+.c.in{opacity:1;transform:none}
+.c::before{content:"";position:absolute;left:0;right:0;top:-40%;height:40%;background:linear-gradient(transparent,rgba(157,107,255,.22),transparent);opacity:0}
+.c:hover,.c:focus-visible,.c.open{border-color:var(--p);box-shadow:0 0 26px rgba(79,124,255,.32),inset 0 0 22px rgba(157,107,255,.12);outline:none}
+.c:hover::before{opacity:1;animation:sc 1.2s linear infinite}
+@keyframes sc{to{top:110%}}
+.c h3{font:400 24px/1.15 "VT323",monospace;color:#fff;letter-spacing:.01em}
+.c .t{color:var(--dim);font-size:12.5px;margin-top:10px}
+.c .m{max-height:0;overflow:hidden;transition:max-height .4s,margin .4s;color:var(--dim);font-size:13px}
+.c.open .m{max-height:140px;margin-top:14px}
+.c .m a{display:inline-block;margin-top:6px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.sk h3{font:400 28px/1 "VT323",monospace;color:var(--b);margin-bottom:12px}
+.sk span{display:inline-block;border:1px solid var(--line);background:var(--card);padding:3px 10px;margin:0 6px 8px 0;font-size:13px;transition:.2s}
+.sk span:hover{background:linear-gradient(90deg,var(--p),var(--b));color:#05030d;border-color:transparent;transform:translate(2px,-2px)}
+.sf{display:flex;flex-wrap:nowrap;gap:6px;align-items:flex-end;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:34px 8px 0;border-bottom:3px solid var(--line);scrollbar-width:none;cursor:grab}
+.sf::-webkit-scrollbar{display:none}.sf.dr{cursor:grabbing;scroll-snap-type:none}
+.bn{display:flex;align-items:center;gap:12px;margin-top:14px}.bn button{font:inherit;color:var(--dim);background:rgba(5,3,13,.7);border:1px solid var(--line);padding:2px 12px;cursor:pointer;transition:.2s}.bn button:hover{color:#fff;border-color:var(--p)}.pr{flex:1;height:3px;background:var(--line)}.pr i{display:block;height:100%;width:10%;background:linear-gradient(90deg,var(--p),var(--b))}
+.bk{flex:none;scroll-snap-align:start;writing-mode:vertical-rl;height:var(--h,190px);padding:12px 7px;font:400 18px/1 "VT323",monospace;color:#fff;border:1px solid rgba(255,255,255,.25);background:linear-gradient(90deg,#2a1a7a,#4f2fd0);transition:transform .3s,box-shadow .3s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk:nth-child(3n+2){background:linear-gradient(90deg,#14307a,#2f63e0)}
+.bk:nth-child(3n){background:linear-gradient(90deg,#3a1a6e,#8a4fd8)}
+.bk:hover,.bk:focus-visible{transform:translateY(-14px);box-shadow:0 0 20px rgba(157,107,255,.55);outline:none}
+.cap{margin-top:14px;color:var(--p);min-height:1.7em}
+.ct{font:400 clamp(34px,6vw,64px)/1.05 "VT323",monospace;margin-bottom:18px}
+.ct a{display:block;width:max-content;max-width:100%;overflow-wrap:anywhere}
+.ct a::before{content:"> ";color:var(--p)}
+footer{padding:50px 22px calc(40px + env(safe-area-inset-bottom,0px));color:var(--dim);font-size:12px;overflow:hidden}
+#wave{color:var(--b);font-size:14px;line-height:1;white-space:nowrap;overflow:hidden;margin-bottom:12px}
+.sh{position:fixed;left:0;bottom:7vh;z-index:1;pointer-events:none;color:var(--b);opacity:.3;font-size:12px;line-height:1.05;white-space:pre;animation:sw 46s linear infinite}
+.sh pre{font:inherit;animation:bob 5s ease-in-out infinite}
+@keyframes sw{from{transform:translateX(-420px)}to{transform:translateX(105vw)}}
+@keyframes bob{50%{transform:translateY(-22px) rotate(-2deg)}}
+#boot{position:fixed;inset:0;z-index:99;background:var(--bg);color:var(--p);padding:12vh 22px;font-size:14px;transition:opacity .6s,visibility .6s}
+#boot.hide{opacity:0;visibility:hidden}
+#boot p{margin-bottom:4px}
+@media(max-width:700px){.sh{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.c{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="boot" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="sh" aria-hidden="true"><pre>
+              ,-.
+        _..--'   '--.._
+ &gt;&lt;_.--'                 '|====
+ &gt;&lt;‾'--.._           ..--'|
+          '--.    ,-'
+              '-'</pre></div>
+
+<div class="tick" aria-hidden="true"><div>
+iħ ∂ψ/∂t = Ĥψ &nbsp;·&nbsp; ∇×B = μ₀J + μ₀ε₀ ∂E/∂t &nbsp;·&nbsp; S = k ln W &nbsp;·&nbsp; ⟨ψ|H|ψ⟩ ≥ E₀ &nbsp;·&nbsp; F = −∇U &nbsp;·&nbsp; θₙ = n·137.5° &nbsp;·&nbsp; sᵗ⁺¹ = f(sᵗ, N(sᵗ)) &nbsp;·&nbsp; R₀ = β/γ &nbsp;·&nbsp;
+iħ ∂ψ/∂t = Ĥψ &nbsp;·&nbsp; ∇×B = μ₀J + μ₀ε₀ ∂E/∂t &nbsp;·&nbsp; S = k ln W &nbsp;·&nbsp; ⟨ψ|H|ψ⟩ ≥ E₀ &nbsp;·&nbsp; F = −∇U &nbsp;·&nbsp; θₙ = n·137.5° &nbsp;·&nbsp; sᵗ⁺¹ = f(sᵗ, N(sᵗ)) &nbsp;·&nbsp; R₀ = β/γ &nbsp;·&nbsp;
+</div></div>
+
+<main>
+<div class="w hero">
+  <h1 data-t="Jordana Wilkes">Jordana Wilkes</h1>
+  <p class="type" id="ty" aria-live="off"></p>
+  <p class="meta">I want to help develop ways of understanding the natural world that account for its complexity, agency, and interconnectedness, and ultimately reshape our relationship with.</p>
+  <nav><a href="#projects">projects</a><a href="#skills">skills</a><a href="#books">books</a><a href="#contact">contact</a></nav>
+</div>
+
+<section id="projects"><div class="w">
+  <h2 data-t="/projects">/projects</h2>
+  <p class="sub">Filter by field. Click a project to open its notes.</p>
+  <div class="f" id="f"></div>
+  <div class="g" id="g"></div>
+</div></section>
+
+<section id="skills"><div class="w">
+  <h2 data-t="/skills">/skills</h2>
+  <p class="sub">What these projects ran on.</p>
+  <div class="sk">
+    <div><h3>code</h3><span>Python</span><span>polyglot programming</span><span>algorithms</span><span>PRNG design</span></div>
+    <div><h3>computation</h3><span>cellular automata</span><span>variational quantum algorithms</span><span>population modelling</span><span>epidemiology models</span><span>linear algebra</span></div>
+    <div><h3>science</h3><span>organic synthesis</span><span>biomimetic design</span><span>electroreception simulation</span><span>circuit design</span><span>quantum randomness</span></div>
+    <div><h3>humanities</h3><span>Linear B and Ancient Greek</span><span>Renaissance art analysis</span><span>Neo-Platonism</span><span>geopolitics of water</span></div>
+  </div>
+</div></section>
+
+<section id="books"><div class="w">
+  <h2 data-t="/books">/books</h2>
+  <p class="sub">These are a couple of the books I have read. I'll update it soon!</p>
+  <div class="sf" id="sf"></div>
+  <div class="bn"><button id="bl" aria-label="Scroll books left">&lt;</button><div class="pr"><i id="pg"></i></div><button id="br" aria-label="Scroll books right">&gt;</button></div>
+  <p class="cap" id="cap">&nbsp;</p>
+</div></section>
+
+<section id="contact"><div class="w">
+  <h2 data-t="/contact">/contact</h2>
+  <div class="ct"><a href="mailto:jordana.wilkes@gmail.com">jordana.wilkes@gmail.com</a><a href="https://github.com/jordanashark" target="_blank" rel="noopener">github.com/jordanashark</a><a href="https://www.linkedin.com/in/jordana-wilkes-924a7834b/" target="_blank" rel="noopener">linkedin.com/in/jordana-wilkes</a></div>
+</div></section>
+</main>
+
+<footer><div id="wave" aria-hidden="true"></div>two waves, superposed. press anywhere and move the mouse: it draws.</footer>
+
+<script>
+const P=[
+["Modelling Slime Mold Intelligence Through Cellular Automata","models life","cellular automata, slime mold"],
+["Variational Quantum Eigensolver in Python","physics code","quantum computing, Python"],
+["Cyanex: A Bio-Inspired Solution for Water Filtration of Microplastics and Pharmaceutical Waste","life","biomimicry, water"],
+["Linear B Ancient Greek Translation Tool","code arts","linguistics, tooling"],
+["Piety, Lust, and Femininity: An Analysis of Lilith in Renaissance Art","arts","art history"],
+["Global Effects of the Yarlung Tsangpo CCP Mega-Dam in Tibet","world","hydrology, geopolitics"],
+["Marine Animal Population Density Model","models life","ecology, modelling"],
+["Ampullae of Lorenzini Simulation","physics life","shark electroreception"],
+["PRNG Research and Creation","code","randomness"],
+["Quantum Random Number Generator (QRNG)","physics code","quantum, entropy"],
+["Dante’s Lucifer as a Reflection of Neo-Platonic Ideas of Evil","arts","literature, philosophy"],
+["Measles Epidemiology Model","models life","epidemiology"],
+["Genetic Inheritance Linear Algebra Model","models life","linear algebra, genetics"]];
+const F=["all","physics","life","models","code","arts","world"];
+const g=document.getElementById('g'),f=document.getElementById('f');
+P.forEach((p,i)=>{const d=document.createElement('article');d.className='c';d.tabIndex=0;d.dataset.c=p[1];d.setAttribute('role','button');d.setAttribute('aria-expanded','false');
+d.innerHTML=`<h3></h3><div class="t">${p[2]}</div><div class="m">// add a short description here.<br><a href="#" onclick="event.stopPropagation()">open project</a></div>`;
+d.querySelector('h3').textContent=p[0];
+const tg=()=>{const o=d.classList.toggle('open');d.setAttribute('aria-expanded',o)};
+d.onclick=tg;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}};g.appendChild(d)});
+const cards=[...g.children];
+F.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',i==0);
+b.onclick=()=>{[...f.children].forEach(x=>x.setAttribute('aria-pressed',x===b));g.classList.add('sw');
+setTimeout(()=>{cards.forEach(c=>{c.style.display=(n=='all'||c.dataset.c.split(' ').includes(n))?'':'none'});g.classList.remove('sw')},260)};f.appendChild(b)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;io.unobserve(el);
+if(el.classList.contains('c'))setTimeout(()=>el.classList.add('in'),(cards.indexOf(el)%4)*90);else scr(el)}}),{threshold:.2});
+cards.forEach(c=>io.observe(c));document.querySelectorAll('h2').forEach(h=>io.observe(h));
+function scr(el){const s=el.dataset.t,ch='01#%&▒░▓';let i=0;const v=setInterval(()=>{el.textContent=s.split('').map((c,k)=>k<i?c:ch[Math.random()*ch.length|0]).join('');if(++i>s.length)clearInterval(v)},45)}
+
+// books (title|author)
+const BK=`The Lily in the Valley|Honoré de Balzac
+Liberté|Paul Éluard
+Le Petit Prince|Antoine de Saint-Exupéry
+Leaves of Grass (First Edition)|Walt Whitman
+The Strange Case of Dr. Jekyll and Mr. Hyde|Robert Louis Stevenson
+Twelfth Night|William Shakespeare
+La Henriade|Voltaire
+La Divine Comédie, Tomes 1–3|Dante
+Jane Eyre|Charlotte Brontë
+Crime and Punishment|Fyodor Dostoevsky
+Anna Karenina|Leo Tolstoy
+The Raven and Other Poems|Edgar Allan Poe
+This Is My Beloved|Walter Benton
+Library of Poetry and Song|William Cullen Bryant
+The Hill We Climb|Amanda Gorman
+Dune|Frank Herbert
+Annihilation|Jeff VanderMeer
+The Hunger Games|Suzanne Collins
+Catching Fire|Suzanne Collins
+Mockingjay|Suzanne Collins
+Shatter Me|Tahereh Mafi
+Unravel Me|Tahereh Mafi
+Ignite Me|Tahereh Mafi
+The Song of Achilles|Madeline Miller
+Circe|Madeline Miller
+Ariadne|Jennifer Saint
+The Lightning Thief|Rick Riordan
+The Sea of Monsters|Rick Riordan
+The Titan’s Curse|Rick Riordan
+The Battle of the Labyrinth|Rick Riordan
+The Last Olympian|Rick Riordan
+Last Night at the Telegraph Club|Malinda Lo
+Patron Saints of Nothing|Randy Ribay
+The Art of Mac Malware|Patrick Wardle
+The Ghidra Book|Chris Eagle and Kara Nance
+Practical Social Engineering|Joe Gray
+Hunting Cyber Criminals|Vinny Troia
+CompTIA Pentest+ Study Guide|Mike Chapple and David Seidl
+Black Hat Python (2nd Edition)|Justin Seitz and Tim Arnold
+Automate the Boring Stuff with Python (2nd Edition)|Al Sweigart
+Purple Team Field Manual|Tim Bryant
+Red Team Field Manual|Ben Clark
+Blue Team Field Manual|Ben Clark and Alan White
+Algorithms of Oppression|Safiya Noble
+Quantum Computing Since Democritus|Scott Aaronson
+A Brief History of Time|Stephen Hawking
+The Whole Shebang|Timothy Ferris
+Relativity: The Special and General Theory|Albert Einstein
+Six Easy Pieces|Richard Feynman
+The Particle at the End of the Universe|Sean Carroll
+The Elegant Universe|Brian Greene
+The Physics of the Impossible|Michio Kaku
+The God Equation|Michio Kaku
+QED|Richard Feynman
+Dark Matter and Dark Energy|Brian Clegg
+Surveiller et Punir|Michel Foucault
+Le Suicide|Émile Durkheim
+Beyond Good and Evil|Friedrich Nietzsche
+The Nature of Things|Lucretius
+Why Nations Fail|Daron Acemoglu and James A. Robinson
+The Narrow Corridor|Daron Acemoglu and James A. Robinson
+I Was Doctor Mengele’s Assistant|Miklós Nyiszli
+The Diary of a Young Girl|Anne Frank
+Night|Elie Wiesel
+Maus: A Survivor’s Tale (Volume 1)|Art Spiegelman
+The Librarian of Auschwitz|Antonio Iturbe
+A Midsummer Night’s Dream|William Shakespeare
+Romeo and Juliet|William Shakespeare
+The Definitive Complete Works of Antoni Gaudí|Antoni Gaudí
+Alone with Michelangelo|Marlene Hill
+The Sculptures of Auguste Rodin|Auguste Rodin
+Hacks, Leaks, and Revelations|Micah Lee
+How to Create a Mind|Ray Kurzweil
+A Short History of Myth|Karen Armstrong
+Exploring Raspberry Pi|Derek Molloy
+Cult of the Dead Cow|Joseph Menn
+Exploding the Phone|Phil Lapsley
+Breaking and Entering|Jeremy Smith
+The Perfect Weapon|David Sanger
+The Art of Invisibility|Kevin Mitnick
+Fancy Bear Goes Phishing|Scott Shapiro
+Letters from a Stoic|Seneca
+Beasts of England|Adam Biles
+Quantum Physics for Dummies|Steven Holzner
+The Illustrated A Brief History of Time & The Universe in a Nutshell|Stephen Hawking
+Something Deeply Hidden|Sean Carroll
+Quantum Mechanics: The Theoretical Minimum|Leonard Susskind and Art Friedman
+Special Relativity and Classical Field Theory: The Theoretical Minimum|Leonard Susskind and Art Friedman
+Greatest Hits|Harlan Ellison
+General Chemistry|Linus Pauling
+Science and Cooking|Michael Brenner, Pia Sørensen and David Weitz
+The Periodic Table|Tom Jackson
+Novels and Stories 1950–1962|Kurt Vonnegut
+Siddhartha|Hermann Hesse
+Leave Me Behind|Kim Morovona
+A Ballad of Phantoms and Hope|K M Moronova
+The Hollow Boys|Monty Jay
+The Guide to the Perplexed|Moses Maimonides
+The Naturals|Jennifer Lynn Barnes
+Fourth Wing|Rebecca Yarros
+A Study in Drowning|Ava Reid
+Brave New World|Aldous Huxley
+Hitler’s Willing Executioners|Daniel Jonah Goldhagen
+A History of the Middle East|Peter Mansfield
+The Art of Shakespeare’s Sonnets|Helen Vendler
+To Kill a Mockingbird|Harper Lee
+A Tramp Abroad, Following the Equator, Other Travels|Mark Twain
+A Selection of Writings: Fear and Trembling, Either/Or, The Present Moment|Søren Kierkegaard
+Discourses of the Elders: The Aztec Huehuetlatolli|Sebastian Purcell
+Perception: The Basics|Bence Nanay
+Art of War|Sun Tzu
+Slaughterhouse-Five|Kurt Vonnegut
+Animal Farm|George Orwell
+Lore|Alexandra Bracken
+Miss Peregrine’s Home for Peculiar Children|Ransom Riggs
+Hollow City|Ransom Riggs
+Library of Souls|Ransom Riggs
+Map of Days|Ransom Riggs
+The Conference of the Birds|Ransom Riggs
+The Desolation of Devil’s Acre|Ransom Riggs
+Weapons of Math Destruction|Cathy O’Neil
+Sunderworld, Vol. I: The Extraordinary Disappointments of Leopold Berry|Ransom Riggs
+A Gentleman in Moscow|Amor Towles
+The Secret History|Donna Tartt`.split('\n').map(l=>l.split('|'));
+const sf=document.getElementById('sf'),cap=document.getElementById('cap');
+BK.forEach((b,i)=>{const e=document.createElement('div');e.className='bk';e.tabIndex=0;e.textContent=b[0];e.setAttribute('aria-label',b[0]+' by '+b[1]);e.style.setProperty('--h',(150+(i*47)%90)+'px');
+const sh=()=>cap.textContent=b[0]+'  /  '+b[1];e.onmouseenter=e.onfocus=sh;sf.appendChild(e)});
+
+const pg=document.getElementById('pg');
+sf.onscroll=()=>{const m=sf.scrollWidth-sf.clientWidth;pg.style.width=(10+90*(m?sf.scrollLeft/m:1))+'%'};
+document.getElementById('bl').onclick=()=>sf.scrollBy({left:-sf.clientWidth*.8,behavior:'smooth'});
+document.getElementById('br').onclick=()=>sf.scrollBy({left:sf.clientWidth*.8,behavior:'smooth'});
+let dx0=0,sl0=0,dg=false;
+sf.addEventListener('pointerdown',e=>{if(e.pointerType!='mouse')return;dg=true;dx0=e.clientX;sl0=sf.scrollLeft;sf.classList.add('dr')});
+addEventListener('pointermove',e=>{if(dg)sf.scrollLeft=sl0-(e.clientX-dx0)});
+addEventListener('pointerup',()=>{dg=false;sf.classList.remove('dr')});
+
+// boot sequence + typewriter
+const L=['> mounting /projects ... ok','> mounting /skills ... ok','> loading iris.3d ... ok','> releasing shark ... ok','> 17 projects found'];
+const bt=document.getElementById('boot');let bi=0;
+const bv=setInterval(()=>{if(bi<L.length){const p=document.createElement('p');p.textContent=L[bi++];bt.appendChild(p)}else{clearInterval(bv);bt.classList.add('hide');type()}},230);
+const W2=['simulating slime molds','solving for the ground state','building a water filter from nature’s blueprint','translating Linear B','reading Dante through Plotinus'];
+let wi=0,ci=0,del=false;const ty=document.getElementById('ty');
+function type(){const w=W2[wi];ci+=del?-1:1;ty.textContent='$ '+w.slice(0,ci);
+let d=del?25:55;if(!del&&ci==w.length){del=true;d=1400}else if(del&&ci==0){del=false;wi=(wi+1)%W2.length;d=300}setTimeout(type,d)}
+
+// 3D halftone iris: build a point cloud, spin it, z-buffer onto a dot grid
+const c=document.getElementById('bg'),x=c.getContext('2d');let W,H,mx=0,my=0,t=0,down=false;const tr=[];
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,D2R=Math.PI/180;
+const X=[],Y=[],Z=[],NX=[],NY=[],NZ=[],L0=[];
+const add=(a,b,c,d,e,f,l)=>{X.push(a);Y.push(b);Z.push(c);NX.push(d);NY.push(e);NZ.push(f);L0.push(l)};
+function petal(phi,th0,th1,L,Wd,cup,rf,c0,c1,beard,nS,nT,lf){
+phi*=D2R;th0*=D2R;th1*=D2R;const cp=Math.cos(phi),sp=Math.sin(phi);let px=0,py=0,pz=0;
+for(let i=0;i<=nS;i++){const s=i/nS,th=th0+(th1-th0)*s,st=Math.sin(th),ct=Math.cos(th);
+if(i){px+=L/nS*st*cp;py+=L/nS*ct;pz+=L/nS*st*sp}
+const w=Wd*Math.sin(Math.PI*Math.pow(s,.7)),Nx=ct*cp,Ny=-st,Nz=ct*sp;
+for(let j=0;j<=nT;j++){const tt=j/nT*2-1,u=Math.abs(tt),off=cup*u*u*w+rf*Wd*.1*s*u*Math.sin(s*26+tt*2)+(lf||0);
+let l=c0+(c1-c0)*s;if(Math.abs(Math.sin(tt*13))<.16)l*=.62;if(u>.93)l+=.25;
+if(beard&&s>.1&&s<.5&&(u<.1||(u<.22&&Math.sin(s*160+j*3)>.2)))l=1;
+add(px-sp*tt*w+Nx*off,py+Ny*off,pz+cp*tt*w+Nz*off,Nx,Ny,Nz,Math.min(1,l))}}}
+for(let k=0;k<3;k++){
+petal(k*120,6,32,185,58,.35,.5,.2,.95,0,90,44);
+petal(60+k*120,62,138,180,70,.3,1,.1,.85,1,90,48);
+petal(60+k*120,66,110,100,26,.15,0,.45,1,0,40,12,-7)}
+for(const ph of [35,215]){const p=ph*D2R,cp=Math.cos(p),sp=Math.sin(p);
+for(let i=0;i<=60;i++){const s=i/60,r=8+s*s*110,y=-255+s*320*(1-.15*s),w=22*Math.sin(Math.PI*Math.pow(s,.55))*(1-.2*s);
+for(let j=0;j<=12;j++){const tt=j/6-1;add(r*cp-sp*tt*w,y+tt*tt*w*.2,r*sp+cp*tt*w,cp,0,sp,Math.abs(tt)<.1?.7:.42+.15*(1-Math.abs(tt)))}}}
+for(let i=0;i<=50;i++)for(let a=0;a<8;a++){const q=a/8*6.283;add(Math.cos(q)*5,-255+i*5.1,Math.sin(q)*5,Math.cos(q),0,Math.sin(q),.55)}
+for(let i=0;i<300;i++){const u=Math.acos(1-2*(i+.5)/300),v=i*2.39996,a=Math.sin(u)*Math.cos(v),b=Math.cos(u),d=Math.sin(u)*Math.sin(v);add(34+a*9,-70+b*28,8+d*9,a,b,d,.6)}
+const n=X.length,fX=Float32Array.from(X),fY=Float32Array.from(Y),fZ=Float32Array.from(Z),fNX=Float32Array.from(NX),fNY=Float32Array.from(NY),fNZ=Float32Array.from(NZ),fL=Float32Array.from(L0);
+const ST=[[0,27,20,80],[.35,91,61,240],[.65,157,107,255],[.85,185,198,255],[1,255,255,255]];
+const PAL=[...Array(24)].map((_,i)=>{const l=i/23;let k=1;while(k<4&&ST[k][0]<l)k++;const a=ST[k-1],b=ST[k],f=(l-a[0])/(b[0]-a[0]);return 'rgb('+[1,2,3].map(j=>Math.round(a[j]+(b[j]-a[j])*f)).join()+')'});
+let sc=1,ox=0,oy=0,gs=6,cols=1,zb,ix;
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight;const m=W<700;
+sc=Math.min(H*(m?.8:.95),820)/470;ox=W*(m?.5:.73);oy=H*.5-35*sc;gs=Math.max(5,Math.round(sc*3.7));
+cols=Math.ceil(W/gs);const N=cols*Math.ceil(H/gs);zb=new Float32Array(N);ix=new Int32Array(N)}
+addEventListener('resize',rs);rs();
+addEventListener('pointerdown',()=>down=true);addEventListener('pointerup',()=>down=false);
+addEventListener('pointermove',e=>{mx=e.clientX/W-.5;my=e.clientY/H-.5;if(down||e.pointerType=='mouse')tr.push({x:e.clientX,y:e.clientY,a:down?1:.5})});
+function draw(){x.clearRect(0,0,W,H);if(!RM)t+=.012;
+const yaw=t*.6+mx,pit=.38+my*.25,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pit),sp=Math.sin(pit);
+zb.fill(1e9);const win=[];
+for(let i=0;i<n;i++){const a=fX[i],b=fY[i],d=fZ[i],x1=a*cy+d*sy,z1=-a*sy+d*cy,y1=b*cp-z1*sp,z2=b*sp+z1*cp,f=900/(900+z2),px=ox+x1*f*sc,py=oy-y1*f*sc;
+if(px<0||py<0||px>=W||py>=H)continue;const cell=(py/gs|0)*cols+(px/gs|0);
+if(z2<zb[cell]){if(zb[cell]===1e9)win.push(cell);zb[cell]=z2;ix[cell]=i}}
+const bk=PAL.map(()=>new Path2D());
+for(const cell of win){const i=ix[cell],a=fNX[i],b=fNY[i],d=fNZ[i],n1=a*cy+d*sy,nz1=-a*sy+d*cy,n2=b*cp-nz1*sp,n3=b*sp+nz1*cp;
+const ndl=Math.abs(-.35*n1+.55*n2-.75*n3);let l=fL[i]*(.5+.7*ndl)*(1+.15*Math.sin(t*2-fY[i]*.04));l=Math.min(1,l);if(l<.08)continue;
+const r=Math.min(.62*gs,.58*gs*Math.pow(l,.8)),px=(cell%cols+.5)*gs,py=((cell/cols|0)+.5)*gs,q=bk[Math.min(23,l*24|0)];q.moveTo(px+r,py);q.arc(px,py,r,0,6.283)}
+x.globalAlpha=W<700?.45:.85;bk.forEach((q,i)=>{x.fillStyle=PAL[i];x.fill(q)});
+x.fillStyle='#9d6bff';
+for(let i=tr.length-1;i>=0;i--){const p=tr[i];p.a-=.025;if(p.a<=0){tr.splice(i,1);continue}x.globalAlpha=p.a;x.fillRect((p.x/8|0)*8,(p.y/8|0)*8,7,7)}
+x.globalAlpha=1;requestAnimationFrame(draw)}
+draw();
+
+// superposed waves
+const wv=document.getElementById('wave'),G='▁▂▃▄▅▆▇█';let tw=0;
+setInterval(()=>{const n=Math.floor(wv.clientWidth/8.4);let s='';
+for(let i=0;i<n;i++){const v=Math.sin(i*.3+tw)+Math.sin(i*.11-tw*1.3);s+=G[Math.min(7,Math.floor((v+2)/4*8))]}wv.textContent=s;tw+=.25},90);
+</script>
+</body>
+</html>
